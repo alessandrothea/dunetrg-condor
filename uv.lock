@@ -42,9 +42,18 @@ wheels = [
 ]
 
 [[package]]
-name = "condor"
+name = "decorator"
+version = "5.2.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/43/fa/6d96a0978d19e17b68d634497769987b16c8f4cd0a7a05048bec693caa6b/decorator-5.2.1.tar.gz", hash = "sha256:65f266143752f734b0a7cc83c46f4618af75b8c5911b00ccb61d0ac9b6da0360", size = 56711, upload-time = "2025-02-24T04:41:34.073Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/4e/8c/f3147f5c4b73e7550fe5f9352eaa956ae838d5c51eb58e7a25b9f3e2643b/decorator-5.2.1-py3-none-any.whl", hash = "sha256:d316bb415a2d9e2d2b3abcc4084c6502fc09240e292cd76a76afc106a1c8e04a", size = 9190, upload-time = "2025-02-24T04:41:32.565Z" },
+]
+
+[[package]]
+name = "dunetrg-condor"
 version = "0.1.0"
-source = { virtual = "." }
+source = { editable = "." }
 dependencies = [
     { name = "click" },
     { name = "htcondor" },
@@ -65,15 +74,6 @@ requires-dist = [
 ]
 
 [[package]]
-name = "decorator"
-version = "5.2.1"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/43/fa/6d96a0978d19e17b68d634497769987b16c8f4cd0a7a05048bec693caa6b/decorator-5.2.1.tar.gz", hash = "sha256:65f266143752f734b0a7cc83c46f4618af75b8c5911b00ccb61d0ac9b6da0360", size = 56711, upload-time = "2025-02-24T04:41:34.073Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/4e/8c/f3147f5c4b73e7550fe5f9352eaa956ae838d5c51eb58e7a25b9f3e2643b/decorator-5.2.1-py3-none-any.whl", hash = "sha256:d316bb415a2d9e2d2b3abcc4084c6502fc09240e292cd76a76afc106a1c8e04a", size = 9190, upload-time = "2025-02-24T04:41:32.565Z" },
-]
-
-[[package]]
 name = "executing"
 version = "2.2.0"
 source = { registry = "https://pypi.org/simple" }
@@ -84,11 +84,11 @@ wheels = [
 
 [[package]]
 name = "htcondor"
-version = "25.7.2"
+version = "25.11.0"
 source = { registry = "https://pypi.org/simple" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/88/03/afef2f6d0d3cacefa2c2a97736439ad44c3b77148d77caa20bbfa507ac16/htcondor-25.7.2-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:5097700ec9c609c752f2e76665031b9925633cff2cba6fe1db2d2ef270e88dcd", size = 50212296, upload-time = "2026-03-12T15:43:08.521Z" },
-    { url = "https://files.pythonhosted.org/packages/d8/94/350a5e0c412095666cf1e771969e226072ab6233ebceabd5994337aad726/htcondor-25.7.2-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:306bf1f714299341b556d46b3ea662822d8ef58780b450177bce5b720ce24e3b", size = 51645252, upload-time = "2026-03-12T15:43:13.913Z" },
+    { url = "https://files.pythonhosted.org/packages/c5/38/da64ab166e271fa3088f573fcda7e4e58817bd9e209f2c7c41e227be95d7/htcondor-25.11.0-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:8cd7efde67d42cbbda3e7f2a564c4c0b27ca7ee60eb8f0482c538628a4176def", size = 51125765, upload-time = "2026-06-11T14:29:34.152Z" },
+    { url = "https://files.pythonhosted.org/packages/fc/f2/b1b3133d3401f795b1975f093ad95e6d2d8fe8c0df0429e321e4e5832573/htcondor-25.11.0-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:46252c51c9aebf0c9412c52b2c7602ba22734a8157ae9c2983e9dce2547f1d0b", size = 52563721, upload-time = "2026-06-11T14:29:36.875Z" },
 ]
 
 [[package]]
